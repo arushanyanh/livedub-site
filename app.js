@@ -179,7 +179,7 @@
     watcher.observe(timeline);
   }
 
-  // --- The questions: typing narrows the list; a group with nothing left is hidden.
+  // --- The questions: the groups are shut until pressed; typing opens the groups that have an answer and hides the rest.
   const input = document.getElementById("faq-search");
   const count = document.getElementById("faq-count");
   const empty = document.getElementById("faq-empty");
@@ -195,7 +195,9 @@
   };
 
   const narrow = () => {
-    const asked = plain(input.value).split(/\s+/).filter(Boolean);
+    // (Russian endings change: "перенос лицензии" must find "перенести лицензию", so a longer word is matched without its ending.)
+    const asked = plain(input.value).split(/\s+/).filter(Boolean)
+      .map((part) => (part.length > 5 ? part.slice(0, -2) : part.length > 4 ? part.slice(0, -1) : part));
     let shown = 0;
     for (const one of all) {
       const fits = asked.every((part) => texts.get(one).includes(part));
@@ -204,7 +206,10 @@
       if (asked.length && fits && shown <= 3) one.open = true;
       if (!asked.length) one.open = false;
     }
-    for (const group of groups) group.hidden = !group.querySelector("details:not([hidden])");
+    for (const group of groups) {
+      group.hidden = !group.querySelector("details:not([hidden])");
+      group.open = asked.length > 0 && !group.hidden;
+    }
     empty.hidden = shown > 0;
     count.textContent = asked.length ? `Найдено: ${shown} ${word(shown)}` : `Всего ${all.length} ${word(all.length)}`;
   };
@@ -213,10 +218,16 @@
     narrow();
   }
 
-  // A link to one question (#q-...) opens it.
+  // A link to one question (#q-...) opens its group and the question; a link to a group (#faq-...) opens the group.
   const openAsked = () => {
     const target = location.hash.startsWith("#q-") && document.getElementById(location.hash.slice(1));
-    if (target && target.tagName === "DETAILS") { target.open = true; target.scrollIntoView({ block: "center" }); }
+    if (target && target.tagName === "DETAILS") {
+      target.closest(".faq-group").open = true;
+      target.open = true;
+      target.scrollIntoView({ block: "center" });
+    }
+    const group = location.hash.startsWith("#faq-") && document.getElementById(location.hash.slice(1));
+    if (group && group.tagName === "DETAILS") group.open = true;
   };
   window.addEventListener("hashchange", openAsked);
   openAsked();
