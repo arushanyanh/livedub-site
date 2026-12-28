@@ -1,4 +1,4 @@
-// LiveDub site: the live demo at the top and the search over the questions. No outside requests.
+// LiveDub site: the examples' player, the live demo at the top, the tutorial and the search over the questions. No outside requests.
 (() => {
   "use strict";
 
@@ -107,6 +107,76 @@
         }
       })();
     }
+  }
+
+  // --- The tutorial: one topic on screen at a time; its still becomes a player when pressed.
+  const learnBox = document.getElementById("learn-box");
+  if (learnBox) {
+    learnBox.classList.add("js");
+    const links = [...learnBox.querySelectorAll(".learn-list a")];
+    const lessons = [...learnBox.querySelectorAll(".lesson")];
+    const show = (id, jump) => {
+      const lesson = document.getElementById(`learn-${id}`);
+      if (!lesson || !lessons.includes(lesson)) return false;
+      for (const one of lessons) {
+        if (one !== lesson) { const playing = one.querySelector("video"); if (playing) playing.pause(); }
+        one.classList.toggle("on", one === lesson);
+      }
+      for (const link of links) {
+        const on = link.dataset.topic === id;
+        link.classList.toggle("on", on);
+        if (on) {
+          link.setAttribute("aria-current", "true");
+          // (the phone's row of topics: keep the chosen one in view)
+          const row = link.parentElement;
+          if (row.scrollWidth > row.clientWidth) row.scrollTo({ left: link.offsetLeft - (row.clientWidth - link.offsetWidth) / 2, behavior: "smooth" });
+        } else link.removeAttribute("aria-current");
+      }
+      if (jump) document.getElementById("learn").scrollIntoView({ block: "start" });
+      return true;
+    };
+    const play = (lesson, file) => {
+      let video = lesson.querySelector("video");
+      if (!video) {
+        const holder = document.createElement("div");
+        holder.className = "lesson-clip";
+        video = document.createElement("video");
+        video.controls = true;
+        video.muted = true;
+        video.playsInline = true;
+        holder.append(video);
+        lesson.querySelector(".lesson-clip").replaceWith(holder);
+      }
+      video.poster = `assets/learn/${file}.jpg`;
+      video.src = `assets/learn/${file}.mp4`;
+      video.play().catch(() => {});
+      for (const chip of lesson.querySelectorAll(".lesson-clips a")) chip.classList.toggle("on", chip.dataset.clip === file);
+    };
+    learnBox.addEventListener("click", (event) => {
+      const topic = event.target.closest(".learn-list a");
+      const clip = event.target.closest("a[data-clip]");
+      if (topic) {
+        event.preventDefault();
+        show(topic.dataset.topic, false);
+        history.replaceState(null, "", `#learn-${topic.dataset.topic}`);
+      } else if (clip) {
+        event.preventDefault();
+        play(clip.closest(".lesson"), clip.dataset.clip);
+      }
+    });
+    // A link to one topic (#learn-ps5), from the page or from outside, opens it.
+    const openTopic = () => { if (location.hash.startsWith("#learn-")) show(location.hash.slice(7), true); };
+    window.addEventListener("hashchange", openTopic);
+    openTopic();
+  }
+
+  // --- The timeline is drawn across once, when it comes into view (it is whole without that too).
+  const timeline = document.getElementById("timeline");
+  if (timeline && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const watcher = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) { timeline.classList.add("play"); watcher.disconnect(); }
+    }, { threshold: 0.5 });
+    watcher.observe(timeline);
   }
 
   // --- The questions: typing narrows the list; a group with nothing left is hidden.

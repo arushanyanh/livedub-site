@@ -21,6 +21,7 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/montserrat-800.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LiveDub", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11, macOS 14.2+", "softwareVersion": "1.5.1", "inLanguage": "ru", "description": "Программа читает субтитры с экрана и в реальном времени озвучивает их по-русски: игры на ПК, PS5 и Xbox, фильмы и стримы.", "url": "https://livedub.net/", "image": "https://livedub.net/assets/og.jpg", "offers": {"@type": "Offer", "price": "25", "priceCurrency": "USD", "url": "https://t.me/LiveDubAppBot"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как играть с PS5?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите в LiveDub «Играть с PS5»: картинка и звук консоли приходят по домашней сети, субтитры читаются сами. В первый раз консоль привязывается PIN-кодом — шаги и видео есть в разделе «Обучение». На Mac игра с PS5 внутри LiveDub работает с macOS 26; на macOS 14–15 выведите консоль приложением Sony «PS Remote Play» и выберите его окно в LiveDub."}}, {"@type": "Question", "name": "Нужна ли прошитая PS5?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, подходит обычная PS5. Она подключается к LiveDub по домашней сети через штатную «Дистанционную игру»."}}, {"@type": "Question", "name": "Зачем при подключении PS5 нужен Account-ID и вход в PSN?", "acceptedAnswer": {"@type": "Answer", "text": "Одного PIN-кода мало: Sony требует для привязки Account-ID аккаунта PSN. Его получают один раз — кнопкой «Найти по нику» или «Войти в PSN». Пароль вводится только на сайте Sony, LiveDub его не видит. Если вход выдаёт ошибку, выключите VPN и блокировщики рекламы и попробуйте ещё раз."}}, {"@type": "Question", "name": "PS5 забирает геймпад, когда я подключаю LiveDub. Что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Привяжите LiveDub ко второму (бесплатному) аккаунту PSN, добавленному на эту же PS5, и включите для него «Дистанционную игру». Играйте под основным аккаунтом своим геймпадом у консоли, а LiveDub будет только показывать экран."}}, {"@type": "Question", "name": "PS5 не подключается: «Сеанс завершён»", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте по порядку: PS5 включена или в режиме покоя с включённым «Оставаться подключённым к интернету»; консоль и компьютер в одной домашней сети; VPN на компьютере выключен; дистанционная игра не занята телефоном или другим устройством. Затем нажмите «Закрыть PS5» и снова «Играть с PS5». Не помогло — напишите в поддержку."}}, {"@type": "Question", "name": "Работает ли LiveDub с Xbox?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Кнопка «Играть с Xbox» открывает игру с консоли прямо в окне LiveDub, вход — через аккаунт Microsoft."}}, {"@type": "Question", "name": "А PS4, Nintendo Switch и карта захвата?", "acceptedAnswer": {"@type": "Answer", "text": "PS4 подключается через «PS Remote Play». Любую консоль, подключённую через карту захвата, LiveDub открывает сам кнопкой «Карта захвата» — отдельная программа для этого не нужна."}}, {"@type": "Question", "name": "С какими играми работает LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "С любыми, где субтитры видны на экране. Есть готовые шаблоны рамки (низ экрана, верх, широкая или узкая полоса) и кнопка «Найти», которая сама определяет место субтитров. Для GTA V и GTA VI есть отдельные шаблоны: рамка ставится сама и читаются только реплики героев."}}, {"@type": "Question", "name": "Что такое готовая русская озвучка?", "acceptedAnswer": {"@type": "Answer", "text": "Для GTA VI и GTA V вместо синтезированного голоса звучат заранее записанные русские голоса: в GTA V — больше 58 тысяч реплик и 325 катсцен сюжетной игры, в GTA VI — около 470 тысяч реплик. Включается переключателем «Готовая русская озвучка» при выбранном шаблоне игры. Нужен интернет, видеокарту это не нагружает. GTA Online не входит."}}, {"@type": "Question", "name": "С готовой озвучкой часть реплик молчит. Это поломка?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Реплики, которых нет в записанной озвучке, не звучат — остаётся только субтитр. Если нужно, чтобы читалось всё, выключите «Готовая русская озвучка»: тогда все реплики прочитает обычный голос. Если молчит всё — проверьте, что в игре включены субтитры, выбран шаблон игры и есть интернет."}}, {"@type": "Question", "name": "В игре нет субтитров. LiveDub поможет?", "acceptedAnswer": {"@type": "Answer", "text": "На Windows — да: режим «По звуку» слушает речь в выбранной программе, переводит и озвучивает её. Для него нужна видеокарта NVIDIA (от GTX 1650 / RTX 2060), и задержка больше, чем по субтитрам. На Mac этого режима пока нет."}}, {"@type": "Question", "name": "В игре нет русских субтитров. Что нужно?", "acceptedAnswer": {"@type": "Answer", "text": "Выберите язык субтитров в LiveDub — программа один раз скачает переводчик (около 10 ГБ на Windows, около 8 ГБ на Mac) и будет переводить реплики сама. На Windows для быстрого перевода нужна видеокарта NVIDIA, на Mac лучше 16 ГБ памяти."}}, {"@type": "Question", "name": "Что такое LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "LiveDub — программа для Windows и Mac, которая в реальном времени озвучивает по-русски игры, фильмы, сериалы и стримы. Она читает субтитры с экрана (или слушает речь) и сразу произносит их голосом диктора. Чтение, перевод и голос работают на вашем компьютере."}}, {"@type": "Question", "name": "Как это работает?", "acceptedAnswer": {"@type": "Answer", "text": "Вы один раз показываете рамкой, где на экране появляются субтитры, и нажимаете «Начать перевод». LiveDub читает каждую новую реплику и произносит её по-русски, а оригинальный звук на это время становится тише. Рамка запоминается для каждой игры."}}, {"@type": "Question", "name": "Какая задержка у голоса?", "acceptedAnswer": {"@type": "Answer", "text": "На современном компьютере голос начинается примерно через 0,7–1 секунду после появления реплики на экране. На слабом компьютере голос начинается позже, особенно если игра идёт на нём же."}}, {"@type": "Question", "name": "С каких языков переводит LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "С английского, французского, немецкого, итальянского, испанского, португальского и польского. Русские субтитры озвучиваются сразу, без перевода. Говорит программа только по-русски."}}, {"@type": "Question", "name": "LiveDub только для игр?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Он озвучивает всё, где на экране есть субтитры: игры, фильмы, сериалы, видео и стримы. Режим «По звуку» на Windows переводит и речь без субтитров — например, в видео или на созвоне."}}, {"@type": "Question", "name": "LiveDub работает только с GTA VI?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, с любыми играми, где есть субтитры на экране. Готовая записанная озвучка есть для GTA VI и сюжетной GTA V, а в остальных играх реплики читает синтезированный голос диктора."}}, {"@type": "Question", "name": "Можно ли пользоваться LiveDub без компьютера, только с консолью?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. LiveDub работает на компьютере с Windows или Mac: консоль передаёт на него картинку и звук по домашней сети, а озвучку вы слышите с компьютера."}}, {"@type": "Question", "name": "Нужен ли интернет?", "acceptedAnswer": {"@type": "Answer", "text": "Для установки, активации и обновлений — да. Обычная озвучка субтитров работает на вашем компьютере без облака. Интернет ещё нужен для готовой русской озвучки (голоса загружаются по ходу игры) и для входа в аккаунт Microsoft при игре с Xbox. PS5 подключается по домашней сети."}}, {"@type": "Question", "name": "Что нового в последней версии?", "acceptedAnswer": {"@type": "Answer", "text": "Версия 1.5.1 (декабрь 2026): перевод и звук игры можно вывести на разные устройства, а готовая русская озвучка GTA V и GTA VI узнаёт реплики и по нерусским субтитрам. В 1.5.0 появились готовая озвучка GTA V, активация с телефона по QR-коду и запасной сервер. Программа обновляется сама кнопкой «Обновить»."}}, {"@type": "Question", "name": "Какими голосами говорит LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "В программе 18 дикторов, мужские и женские. Можно читать всё одним голосом, двумя (мужской и женский) или дать каждому персонажу свой голос. Любому персонажу можно назначить диктора вручную и послушать его кнопкой ▶."}}, {"@type": "Question", "name": "Перевод звучит только одним голосом. Как сделать разные?", "acceptedAnswer": {"@type": "Answer", "text": "Остановите перевод и в настройке «Разные говорящие» выберите «Различать точно» или «Различать быстро» — тогда у каждого персонажа будет свой голос. По умолчанию стоит «Два голоса — мужской и женский»."}}, {"@type": "Question", "name": "Есть ли у диктора интонация?", "acceptedAnswer": {"@type": "Answer", "text": "Да, «Живая интонация» включена по умолчанию: диктор говорит спокойно, возбуждённо, громче или тише — по звуку оригинальной реплики и по знакам в субтитрах. Задержку это не добавляет."}}, {"@type": "Question", "name": "Слышно ли оригинальную озвучку?", "acceptedAnswer": {"@type": "Answer", "text": "Пока говорит диктор, звук выбранной игры или программы убавляется — по умолчанию до 20 %. Уровень настраивается ползунком «Громкость оригинала под переводом»."}}, {"@type": "Question", "name": "Можно вывести перевод в наушники, а игру — в колонки?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Внизу правой панели есть два списка: «Куда выводить перевод» и «Куда выводить оригинал». Выбор запоминается. Если игра уже играла звук и осталась на прежнем устройстве, перезапустите в ней видео или саму игру."}}, {"@type": "Question", "name": "Можно записывать видео или вести стрим с переводом?", "acceptedAnswer": {"@type": "Answer", "text": "Да, через OBS. LiveDub подключается к OBS, добавляет в запись голос перевода и приглушает под ним звук игры. Настройка — в блоке «Запись через OBS», шаги есть в инструкции."}}, {"@type": "Question", "name": "Можно ли убрать окно LiveDub с экрана во время игры?", "acceptedAnswer": {"@type": "Answer", "text": "Да. «Маленькое окно» сворачивает программу в компактную панель поверх игры: последняя реплика, голоса персонажей, две громкости и кнопка «Остановить»."}}, {"@type": "Question", "name": "Какой нужен компьютер с Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 10 (версия 2004 и новее) или Windows 11, 64 бита. Минимум: процессор 4 ядра / 8 потоков, 8 ГБ памяти, 8 ГБ на диске. Лучше: 6–8 ядер, 16 ГБ памяти."}}, {"@type": "Question", "name": "На каких Mac работает LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "На Mac с чипом Apple (M1 и новее) с macOS 14.2 или новее. Минимум 8 ГБ памяти и 2,5 ГБ на диске, лучше M2 и новее с 16 ГБ. На Mac с процессором Intel программа не работает."}}, {"@type": "Question", "name": "Нужна ли видеокарта?", "acceptedAnswer": {"@type": "Answer", "text": "Для озвучки русских субтитров и для готовой русской озвучки — нет, всё считает процессор, видеокарта остаётся игре. Видеокарта NVIDIA нужна на Windows для режима «По звуку» и для быстрого перевода субтитров с других языков. Карты AMD и Intel для этих двух режимов не подходят."}}, {"@type": "Question", "name": "Сколько места нужно на диске?", "acceptedAnswer": {"@type": "Answer", "text": "Windows: около 8 ГБ, с переводом с других языков — около 18 ГБ. Mac: 2,5 ГБ (лучше иметь 5 ГБ), с переводом — ещё около 9 ГБ."}}, {"@type": "Question", "name": "Компьютер слабый, голос запаздывает. Что сделать?", "acceptedAnswer": {"@type": "Answer", "text": "В настройке «Разные говорящие» выберите «Два голоса» или «Одним голосом», в «Чтении текста» — более лёгкий вариант, и закройте лишние программы, особенно браузер с множеством вкладок. Кнопка «Проверка компьютера» сама подскажет, что мешает."}}, {"@type": "Question", "name": "Чем версия для Mac отличается от Windows?", "acceptedAnswer": {"@type": "Answer", "text": "На Mac есть озвучка субтитров, перевод с других языков, готовая русская озвучка, PS5 и Xbox. Режима «По звуку» на Mac пока нет. При первом запуске macOS спросит разрешения на запись экрана и звук программ — их нужно дать."}}, {"@type": "Question", "name": "Как купить LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "В Telegram-боте @LiveDubAppBot: откройте его, нажмите «Запустить», выберите способ оплаты и оплатите. Бот напишет «Доступ к LiveDub открыт», спросит, Windows у вас или Mac, и пришлёт инструкцию и кнопку для скачивания."}}, {"@type": "Question", "name": "Сколько стоит LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "Сейчас действует скидка 50 %: 25 долларов вместо 50. При оплате картой или по СБП сумма в рублях считается по курсу — около 2 050 ₽, в Telegram Stars — 1900. Цена для Windows и Mac одинаковая. Точная сумма всегда показана на кнопке оплаты в боте."}}, {"@type": "Question", "name": "Какие есть способы оплаты?", "acceptedAnswer": {"@type": "Answer", "text": "Три: банковской картой или по СБП, криптовалютой через @CryptoBot и Telegram Stars. PayPal нет. При оплате картой или по СБП входите на странице оплаты через Telegram, а не по e-mail — иначе оплата может не дойти до бота."}}, {"@type": "Question", "name": "Я оплатил, а ссылка на программу не пришла", "acceptedAnswer": {"@type": "Answer", "text": "Отправьте боту команду /my — он пришлёт ссылку на скачивание заново. Если не помогло, напишите в поддержку @live_dub."}}, {"@type": "Question", "name": "Это подписка?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, покупка разовая. Обновления бесплатные: программа сама предлагает их при запуске."}}, {"@type": "Question", "name": "На скольких компьютерах работает одна покупка?", "acceptedAnswer": {"@type": "Answer", "text": "Одна покупка — один компьютер. Windows и Mac считаются двумя разными компьютерами. Переустановка на том же компьютере не считается."}}, {"@type": "Question", "name": "Можно купить один раз и пользоваться на Windows и на Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Скачать можно обе версии, но лицензия одновременно работает только на одном компьютере. Чтобы пользоваться на двух компьютерах сразу, нужны две покупки."}}, {"@type": "Question", "name": "Я сменил компьютер. Как перенести лицензию?", "acceptedAnswer": {"@type": "Answer", "text": "Установите LiveDub на новом компьютере и в окне активации откройте бота — он предложит перенести лицензию. Самостоятельно это можно делать раз в 30 дней, чаще — через поддержку."}}, {"@type": "Question", "name": "Есть ли пробный период?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Посмотреть программу в работе можно в видео на YouTube и в разделе «Как это выглядит» на этой странице."}}, {"@type": "Question", "name": "Можно ли вернуть деньги?", "acceptedAnswer": {"@type": "Answer", "text": "Вопросы по оплате и возврату решает поддержка: напишите @live_dub."}}, {"@type": "Question", "name": "Как активировать программу?", "acceptedAnswer": {"@type": "Answer", "text": "При первом запуске откроется окно активации. Если Telegram есть на компьютере — нажмите кнопку, откроется бот. Если Telegram только на телефоне — наведите камеру на QR-код или скопируйте ссылку и отправьте её себе. В боте нажмите «Запустить» с того аккаунта, с которого покупали: лицензия придёт в программу сама."}}, {"@type": "Question", "name": "Windows не даёт установить программу", "acceptedAnswer": {"@type": "Answer", "text": "У LiveDub для Windows пока нет цифровой подписи, поэтому Windows показывает синее окно «Система Windows защитила ваш компьютер». Нажмите «Подробнее», затем «Выполнить в любом случае». Запускайте только файл, полученный в боте. Если установку блокирует «Интеллектуальное управление приложениями» — напишите в поддержку, подскажем, что сделать."}}, {"@type": "Question", "name": "Mac пишет «Не удаётся открыть программу»", "acceptedAnswer": {"@type": "Answer", "text": "Так бывает, если файл скачан через приложение Telegram. Удалите его и скачайте по ссылке из бота в браузере (Safari или Chrome). Программа подписана и проверена Apple: при первом запуске достаточно нажать «Открыть»."}}, {"@type": "Question", "name": "Нажимаю на значок LiveDub — ничего не происходит", "acceptedAnswer": {"@type": "Answer", "text": "Подождите 15 секунд и откройте программу снова: она сама запустится в режиме без видеокарты. Если не помогло — напишите в поддержку."}}, {"@type": "Question", "name": "Как обновить LiveDub?", "acceptedAnswer": {"@type": "Answer", "text": "Программа сама предлагает обновление при запуске: нажмите «Обновить», затем «Перезапустить и обновить». Если кнопка не появилась, получите свежий установщик в боте командой /my и установите поверх старой версии — настройки и активация сохранятся."}}, {"@type": "Question", "name": "LiveDub читает лишний текст с экрана", "acceptedAnswer": {"@type": "Answer", "text": "Сузьте рамку так, чтобы в неё попадали только субтитры, или выберите готовый шаблон рамки. Текст в квадратных скобках и имена персонажей перед репликой программа не читает сама. Для GTA V и GTA VI выберите шаблон игры — он читает только реплики героев."}}, {"@type": "Question", "name": "Субтитры перестали озвучиваться", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите «Остановить», затем «Начать перевод» — перезапускать программу не нужно. Проверьте, что рамка стоит на месте субтитров (кнопка «Показать рамку») и что в игре они включены."}}, {"@type": "Question", "name": "Перевод запущен, но голоса нет", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте по порядку: в игре включены субтитры; рамка стоит на них (кнопка «Показать рамку»); «Громкость перевода» не на нуле; «Язык субтитров» в LiveDub совпадает с языком субтитров в игре. Затем нажмите «Остановить» и «Начать перевод»."}}, {"@type": "Question", "name": "Куда писать, если ничего не помогло?", "acceptedAnswer": {"@type": "Answer", "text": "В поддержку в Telegram: @live_dub. Нажмите в LiveDub «Сообщить о проблеме» — программа сохранит файл с журналами в папку «Загрузки». Пришлите его и опишите, что случилось. Паролей и лицензии в этом файле нет."}}]}</script>
@@ -37,6 +38,7 @@
     <nav class="nav" aria-label="Разделы">
       <a href="#watch">Примеры</a>
       <a href="#consoles">Консоли</a>
+      <a href="#learn">Обучение</a>
       <a href="#dub">Готовая озвучка</a>
       <a href="#features">Возможности</a>
       <a href="#requirements">Требования</a>
@@ -91,10 +93,21 @@
       </div>
     </div>
   </div>
+  <div class="wrap">
+    <ul class="works" aria-label="С чем работает LiveDub">
+      <li>PlayStation 5</li>
+      <li>Xbox Series X|S</li>
+      <li>PS4 и Switch через карту захвата</li>
+      <li>Игры на ПК</li>
+      <li>Фильмы и стримы</li>
+      <li>Windows и Mac</li>
+    </ul>
+  </div>
 </section>
 
 <section class="band" id="watch">
   <div class="wrap">
+    <p class="eyebrow">Примеры</p>
     <h2>Послушайте, как это звучит</h2>
     <p class="lead-small">Настоящие записи игры, пропущенные через LiveDub. Голос записан отдельной дорожкой и сведён с видео без сдвига — задержка ровно такая, какой её даёт программа.</p>
     <div class="watch" id="watch-box">
@@ -130,7 +143,7 @@
       <li>
         <span class="num">2</span>
         <h3>Нажмите «Играть с PS5» или «Играть с Xbox»</h3>
-        <p>Картинка и звук консоли приходят в LiveDub по домашней сети. Привязка делается один раз, по шагам из раздела «Обучение».</p>
+        <p>Картинка и звук консоли приходят в LiveDub по домашней сети. Привязка делается один раз: по шагам для <a href="#learn-ps5">PS5</a> и для <a href="#learn-xbox">Xbox</a>.</p>
       </li>
       <li>
         <span class="num">3</span>
@@ -140,18 +153,22 @@
     </ol>
     <div class="grid grid-4">
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a4 4 0 0 1 4 4.5l-.6 3.6a2.3 2.3 0 0 1-4 1.2L14.5 15h-5l-1.9 2.3a2.3 2.3 0 0 1-4-1.2L3 12.5A4 4 0 0 1 7 8z"/><path d="M8 10.5v3M6.5 12h3"/><path d="M15.5 11h.01M17.5 13h.01"/></svg></span>
         <h3>PlayStation 5</h3>
         <p>Обычная консоль, через штатную «Дистанционную игру». На Mac — с macOS 26; на более старых версиях через PS Remote Play.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a4 4 0 0 1 4 4.5l-.6 3.6a2.3 2.3 0 0 1-4 1.2L14.5 15h-5l-1.9 2.3a2.3 2.3 0 0 1-4-1.2L3 12.5A4 4 0 0 1 7 8z"/><path d="M8 10.5v3M6.5 12h3"/><path d="M15.5 11h.01M17.5 13h.01"/></svg></span>
         <h3>Xbox</h3>
         <p>Кнопка «Играть с Xbox» открывает игру с консоли в окне LiveDub. Вход — через аккаунт Microsoft.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 17v2M17 17v2M7.5 11h4"/><circle cx="16" cy="12" r="1.3"/></svg></span>
         <h3>PS4, Switch и другие</h3>
         <p>PS4 — через PS Remote Play. Любая консоль — через карту захвата: LiveDub открывает её сам, без отдельных программ.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg></span>
         <h3>Игры на ПК</h3>
         <p>Запустите игру и LiveDub на одном компьютере. Рамка субтитров сама подстраивается под окно игры.</p>
       </article>
@@ -162,6 +179,7 @@
 
 <section class="band" id="how">
   <div class="wrap">
+    <p class="eyebrow">Внутри</p>
     <h2>Что происходит внутри</h2>
     <ol class="steps">
       <li>
@@ -180,12 +198,176 @@
         <p>У мужчин и женщин разные голоса, а при желании — свой голос у каждого персонажа. Пока звучит перевод, оригинал становится тише и возвращается обратно.</p>
       </li>
     </ol>
+    <figure class="timeline" id="timeline">
+      <figcaption>Одна реплика по секундам</figcaption>
+      <div class="tl">
+        <div class="tl-line"><i></i></div>
+        <ol>
+          <li class="tl-0"><b>0 с</b><span>Субтитр появился на экране</span></li>
+          <li class="tl-2"><b>0,2 с</b><span>LiveDub прочитал строку</span></li>
+          <li class="tl-3"><b>0,3 с</b><span>Звучит готовая озвучка</span></li>
+          <li class="tl-6"><b>0,6 с</b><span>Говорит диктор LiveDub</span></li>
+        </ol>
+      </div>
+      <p class="note">Середина по 160–200 репликам в записях из раздела «Примеры». Отдельные длинные реплики звучат позже, до 1,5–2 секунд.</p>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="learn">
+  <div class="wrap">
+    <p class="eyebrow">Обучение</p>
+    <h2>Как пользоваться LiveDub</h2>
+    <p class="lead-small">Те же короткие уроки, что открываются в программе при первом запуске. 13 тем, ролики сняты с настоящего окна LiveDub.</p>
+    <div class="learn" id="learn-box">
+      <nav class="learn-list" aria-label="Темы обучения">
+        <a href="#learn-basics" class="on" data-topic="basics"><b>Как работает LiveDub</b><em>Как работает</em><span>≈ 1 мин</span></a>
+        <a href="#learn-ps5" data-topic="ps5"><b>Игра на PS5</b><em>PS5</em><span>≈ 3 мин</span></a>
+        <a href="#learn-xbox" data-topic="xbox"><b>Игра на Xbox</b><em>Xbox</em><span>≈ 2 мин</span></a>
+        <a href="#learn-pc" data-topic="pc"><b>Игра на компьютере с субтитрами</b><em>Игра на ПК</em><span>≈ 2 мин</span></a>
+        <a href="#learn-voices" data-topic="voices"><b>Голоса персонажей</b><em>Голоса</em><span>≈ 2 мин</span></a>
+        <a href="#learn-templates" data-topic="templates"><b>Шаблоны рамки и игр</b><em>Шаблоны</em><span>≈ 1 мин</span></a>
+        <a href="#learn-translator" data-topic="translator"><b>Перевод с английского и других языков</b><em>Перевод</em><span>≈ 1 мин</span></a>
+        <a href="#learn-sound" data-topic="sound"><b>Фильм или игра без субтитров</b><em>Без субтитров</em><span>≈ 2 мин</span></a>
+        <a href="#learn-compact" data-topic="compact"><b>Маленькое окно поверх игры</b><em>Маленькое окно</em><span>≈ 1 мин</span></a>
+        <a href="#learn-obs" data-topic="obs"><b>Запись и стримы через OBS</b><em>Запись в OBS</em><span>≈ 1 мин</span></a>
+        <a href="#learn-tuning" data-topic="tuning"><b>Тонкая настройка</b><em>Настройка</em><span>≈ 1 мин</span></a>
+        <a href="#learn-licence" data-topic="licence"><b>Лицензия и другой компьютер</b><em>Лицензия</em><span>≈ 1 мин</span></a>
+        <a href="#learn-trouble" data-topic="trouble"><b>Если что-то не работает</b><em>Не работает</em><span>≈ 1 мин</span></a>
+      </nav>
+      <div class="learn-body">
+        <article class="lesson on" id="learn-basics">
+          <a class="lesson-clip" href="assets/learn/basics.mp4" data-clip="basics"><img src="assets/learn/basics.jpg" width="960" height="540" loading="lazy" alt="Ролик: Окно программы"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">18 с</span></i></span></a>
+          <h3>Как работает LiveDub</h3>
+          <p>LiveDub читает субтитры с экрана — или слушает речь — и озвучивает их по-русски.</p>
+          <p>Слева в окне: режим, программа, область субтитров, голос и кнопка «Начать перевод». В середине появляются реплики: кто сказал, через сколько был готов текст и через сколько прозвучал голос. Справа — голоса персонажей.</p>
+          <p>Подсказка к любой настройке появляется, если задержать на ней мышь. Обучение открывается кнопкой вверху окна.</p>
+        </article>
+        <article class="lesson" id="learn-ps5">
+          <a class="lesson-clip" href="assets/learn/ps5.mp4" data-clip="ps5"><img src="assets/learn/ps5.jpg" width="960" height="540" loading="lazy" alt="Ролик: Как подключить"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">59 с</span></i></span></a>
+          <div class="lesson-clips" role="group" aria-label="Ролики темы">
+            <a href="assets/learn/ps5.mp4" data-clip="ps5" data-length="59" class="on">Как подключить</a>
+            <a href="assets/learn/ps5-pin.mp4" data-clip="ps5-pin" data-length="14">PIN для привязки</a>
+            <a href="assets/learn/ps5-pair.mp4" data-clip="ps5-pair" data-length="8">Bluetooth на геймпаде</a>
+            <a href="assets/learn/ps5-status.mp4" data-clip="ps5-status" data-length="9">Скрыть плашку на PS5</a>
+          </div>
+          <h3>Игра на PS5</h3>
+          <ol class="lesson-steps">
+            <li>Нажмите «Играть с PS5». Картинка консоли появится прямо в окне LiveDub, субтитры читаются с неё.</li>
+            <li>В первый раз войдите в аккаунт PSN. Пароль вводится только на сайте Sony.</li>
+            <li>Привяжите консоль 8-значным PIN: на PS5 откройте «Настройки» → «Система» → «Дистанционная игра» → «Привязать устройство».</li>
+            <li>Выберите, чем играть. Геймпад, подключённый к самой PS5, работает, если привязать LiveDub ко второму аккаунту PSN. Или подключите геймпад к компьютеру по Bluetooth.</li>
+          </ol>
+          <p class="lesson-note">Если на экране PS5 висит плашка «Дистанционная игра подключена», её можно скрыть в настройках консоли — это показано в четвёртом ролике. На Mac картинка PS5 открывается в отдельном окне, для этого нужна macOS 26.</p>
+        </article>
+        <article class="lesson" id="learn-xbox">
+          <a class="lesson-clip" href="assets/learn/xbox.mp4" data-clip="xbox"><img src="assets/learn/xbox.jpg" width="960" height="540" loading="lazy" alt="Ролик: Как подключить"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">14 с</span></i></span></a>
+          <h3>Игра на Xbox</h3>
+          <ol class="lesson-steps">
+            <li>Нажмите «Играть с Xbox». LiveDub покажет код.</li>
+            <li>Введите код на microsoft.com/link и войдите в аккаунт Microsoft. Пароль вводится только на сайте Microsoft.</li>
+            <li>Выберите консоль и нажмите «Играть». Консоль в режиме ожидания можно включить отсюда же.</li>
+            <li>Играйте геймпадом, подключённым к Xbox, как обычно. Геймпад можно подключить и к компьютеру — тогда нажатия идут на консоль через LiveDub.</li>
+          </ol>
+          <p class="lesson-note">Субтитры и звук LiveDub берёт прямо из трансляции, поэтому окно можно свернуть.</p>
+        </article>
+        <article class="lesson" id="learn-pc">
+          <a class="lesson-clip" href="assets/learn/pc.mp4" data-clip="pc"><img src="assets/learn/pc.jpg" width="960" height="540" loading="lazy" alt="Ролик: Первый запуск"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">27 с</span></i></span></a>
+          <div class="lesson-clips" role="group" aria-label="Ролики темы">
+            <a href="assets/learn/pc.mp4" data-clip="pc" data-length="27" class="on">Первый запуск</a>
+            <a href="assets/learn/area.mp4" data-clip="area" data-length="27">Как поставить рамку</a>
+          </div>
+          <h3>Игра на компьютере с субтитрами</h3>
+          <ol class="lesson-steps">
+            <li>Включите в игре субтитры. Если игра умеет показывать имена говорящих, включите и их: так LiveDub лучше поймёт, кто говорит.</li>
+            <li>Выберите игру в списке «Приложение».</li>
+            <li>Покажите, где субтитры: «Изменить» — выделить мышью, шаблон — готовое место, «Найти» — LiveDub найдёт сам, пока в игре говорят.</li>
+            <li>Подгоните рамку за края и углы, чтобы внутри было имя говорящего и все строки. Её можно двигать даже во время перевода.</li>
+            <li>Выберите язык субтитров и нажмите «Начать перевод».</li>
+          </ol>
+        </article>
+        <article class="lesson" id="learn-voices">
+          <a class="lesson-clip" href="assets/learn/voices.mp4" data-clip="voices"><img src="assets/learn/voices.jpg" width="960" height="540" loading="lazy" alt="Ролик: Выбор голосов"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">16 с</span></i></span></a>
+          <h3>Голоса персонажей</h3>
+          <p>В списке «Разные говорящие» три варианта: один голос на всё, два — мужской и женский, или свой голос у каждого персонажа.</p>
+          <p>Справа появляются персонажи. Каждому можно выбрать диктора, кнопкой ▶ послушать его на последней реплике, а лишнего отключить. Голоса запоминаются для каждой игры отдельно.</p>
+          <p>«Голоса одновременно» разрешает персонажам говорить вместе, когда реплики идут подряд.</p>
+        </article>
+        <article class="lesson" id="learn-templates">
+          <a class="lesson-clip" href="assets/learn/templates.mp4" data-clip="templates"><img src="assets/learn/templates.jpg" width="960" height="540" loading="lazy" alt="Ролик: Шаблоны"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">9 с</span></i></span></a>
+          <h3>Шаблоны рамки и игр</h3>
+          <p>В списке «Шаблон рамки» есть готовые места для субтитров: низ экрана, широкая полоса, одна строка и другие.</p>
+          <p>У некоторых игр свой шаблон, например «GTA VI» и «GTA V». Рамка ставится сама, а субтитры читаются по правилам этой игры: озвучиваются реплики с именем говорящего. В игре должны быть включены субтитры с именами.</p>
+        </article>
+        <article class="lesson" id="learn-translator">
+          <a class="lesson-clip" href="assets/learn/translator.mp4" data-clip="translator"><img src="assets/learn/translator.jpg" width="960" height="540" loading="lazy" alt="Ролик: Переводчик"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">11 с</span></i></span></a>
+          <h3>Перевод с английского и других языков</h3>
+          <p>Если субтитры не на русском, выберите их язык в списке «Язык субтитров». В первый раз LiveDub предложит скачать переводчик — около 10 ГБ, один раз.</p>
+          <p>На Windows переводчику нужна видеокарта NVIDIA с 9 ГБ видеопамяти; на слабой карте перевод медленнее. На Mac — Apple Silicon и от 16 ГБ памяти.</p>
+          <p>Русские субтитры озвучиваются сразу, переводчик для них не нужен.</p>
+        </article>
+        <article class="lesson" id="learn-sound">
+          <a class="lesson-clip" href="assets/learn/sound.mp4" data-clip="sound"><img src="assets/learn/sound.jpg" width="960" height="540" loading="lazy" alt="Ролик: Режим «По звуку»"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">13 с</span></i></span></a>
+          <h3>Фильм или игра без субтитров</h3>
+          <p>Режим «По звуку»: LiveDub слушает речь в выбранной программе, переводит её и говорит по-русски.</p>
+          <p>Выберите программу, которая звучит, и язык речи. С настройкой «Разные говорящие» LiveDub различает голоса и даёт каждому свой.</p>
+          <p>Нужны Windows, видеокарта NVIDIA и переводчик. На Mac этот режим пока недоступен.</p>
+        </article>
+        <article class="lesson" id="learn-compact">
+          <a class="lesson-clip" href="assets/learn/compact.mp4" data-clip="compact"><img src="assets/learn/compact.jpg" width="960" height="540" loading="lazy" alt="Ролик: Маленькое окно"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">9 с</span></i></span></a>
+          <h3>Маленькое окно поверх игры</h3>
+          <p>Во время перевода вверху появляется кнопка «Маленькое окно»: LiveDub сворачивается в окошко поверх игры.</p>
+          <p>В нём видны последняя реплика и кто её сказал, громкость перевода и оригинала, кнопки «Область» и «Остановить». Кнопка «Развернуть» возвращает обычное окно.</p>
+        </article>
+        <article class="lesson" id="learn-obs">
+          <a class="lesson-clip" href="assets/learn/obs.mp4" data-clip="obs"><img src="assets/learn/obs.jpg" width="960" height="540" loading="lazy" alt="Ролик: Как подключить OBS"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">34 с</span></i></span></a>
+          <h3>Запись и стримы через OBS</h3>
+          <ol class="lesson-steps">
+            <li>В OBS откройте «Сервис» → «Настройки сервера WebSocket» и включите сервер.</li>
+            <li>Нажмите «Показать сведения о подключении» и скопируйте пароль сервера.</li>
+            <li>Вставьте пароль в LiveDub, в поле «Пароль сервера OBS», и нажмите «Подключить».</li>
+            <li>Выберите «Звук игры в OBS». В микшере OBS появится канал «LiveDub» — это голос перевода.</li>
+          </ol>
+          <p class="lesson-note">«Звук рабочего стола» в микшере OBS выключите, иначе всё запишется дважды.</p>
+        </article>
+        <article class="lesson" id="learn-tuning">
+          <a class="lesson-clip" href="assets/learn/tuning.mp4" data-clip="tuning"><img src="assets/learn/tuning.jpg" width="960" height="540" loading="lazy" alt="Ролик: Настройки"><span class="lesson-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><i>Смотреть ролик · <span class="lesson-length">14 с</span></i></span></a>
+          <h3>Тонкая настройка</h3>
+          <p>«Громкость перевода» и «Громкость оригинала под переводом» — ползунки в разделе «Озвучка». Их можно двигать во время игры.</p>
+          <p>«Живая интонация» — вопросы и восклицания звучат живее.</p>
+          <p>«Чтение текста» — если субтитры читаются с ошибками, попробуйте другой способ: «Точное» читает любые субтитры.</p>
+          <p>«Имя персонажа» — как игра подписывает говорящего: «Имя: текст» или отдельной строкой.</p>
+          <p>«Куда выводить перевод» и «Куда выводить оригинал» — голос можно отправить в наушники, а игру оставить в колонках.</p>
+        </article>
+        <article class="lesson" id="learn-licence">
+          <h3>Лицензия и другой компьютер</h3>
+          <p>Одна покупка — один компьютер. LiveDub активируется через бота <a href="https://t.me/LiveDubAppBot" rel="noopener">@LiveDubAppBot</a>: в окне активации откройте бота кнопкой или QR-кодом с телефона.</p>
+          <p>Переустановили Windows — скачайте программу в боте командой /my и активируйте снова. Обычно это тот же компьютер, переносить ничего не нужно.</p>
+          <p>Новый компьютер — перенесите лицензию в боте. Это можно делать раз в 30 дней, чаще — через поддержку <a href="https://t.me/live_dub" rel="noopener">@live_dub</a>.</p>
+        </article>
+        <article class="lesson" id="learn-trouble">
+          <h3>Если что-то не работает</h3>
+          <dl class="lesson-faq">
+            <div><dt>«Субтитры не найдены»</dt><dd>Нажмите «Найти», когда в игре говорят. Видео не должно стоять на паузе.</dd></div>
+            <div><dt>Рамка есть, а голоса нет</dt><dd>Проверьте, что субтитры внутри рамки и выбран их язык. С шаблоном игры в ней должны быть включены имена говорящих.</dd></div>
+            <div><dt>Голос начинается поздно</dt><dd>В списке «Разные говорящие» выберите «Два голоса — мужской и женский».</dd></div>
+            <div><dt>«Похоже, установке мешает антивирус»</dt><dd>Нажмите «Повторить». Не помогло — приостановите антивирус на время установки.</dd></div>
+            <div><dt>«Переводчик не успел загрузиться»</dt><dd>Видеопамять занята: закройте лишние программы и повторите.</dd></div>
+            <div><dt>Режим «По звуку» недоступен</dt><dd>Для него нужна видеокарта NVIDIA. Режим «По субтитрам» работает и без неё.</dd></div>
+            <div><dt>Windows не даёт запустить LiveDub</dt><dd>В синем окне нажмите «Подробнее» → «Выполнить в любом случае». Если окно другое, откройте PDF-инструкцию, которую прислал бот.</dd></div>
+            <div><dt>Mac: LiveDub не видит экран или не слышит программы</dt><dd>«Системные настройки» → «Конфиденциальность и безопасность» → «Запись экрана и системного звука»: разрешите LiveDub и перезапустите его.</dd></div>
+            <div><dt>«Движок остановился» с кодом</dt><dd>Напишите в поддержку <a href="https://t.me/live_dub" rel="noopener">@live_dub</a> и пришлите отчёт: его собирает сама программа.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="band" id="look">
   <div class="wrap look">
     <div class="look-text">
+      <p class="eyebrow">Окно программы</p>
       <h2>Как это выглядит</h2>
       <p>Слева — что переводить, в центре — лента реплик с честными цифрами задержки, справа — голоса персонажей. Во время игры окно сворачивается в маленькую панель поверх экрана.</p>
       <ul class="ticks">
@@ -193,10 +375,7 @@
         <li>Любому герою можно выбрать диктора и сразу послушать</li>
         <li>Интерфейс на русском, английском и испанском</li>
       </ul>
-      <video class="clip" controls preload="none" poster="assets/window.webp" width="1280" height="720">
-        <source src="assets/basics-ru.webm" type="video/webm">
-      </video>
-      <p class="note">Короткое видео из раздела «Обучение» внутри программы.</p>
+      <div class="cta"><a class="btn btn-ghost" href="#learn-basics">Посмотреть окно в ролике</a></div>
     </div>
     <figure class="shot">
       <img src="assets/window.webp" width="1600" height="981" loading="lazy" alt="Окно LiveDub во время перевода: лента реплик с временем до голоса и список голосов персонажей">
@@ -207,6 +386,7 @@
 
 <section class="band" id="modes">
   <div class="wrap">
+    <p class="eyebrow">Режимы</p>
     <h2>Два режима</h2>
     <div class="modes">
       <article class="mode">
@@ -235,29 +415,36 @@
 
 <section class="band" id="features">
   <div class="wrap">
+    <p class="eyebrow">Возможности</p>
     <h2>Что умеет LiveDub</h2>
     <div class="grid">
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9" r="2.3"/><path d="M16.8 14c2.3.3 3.8 1.8 4.2 4.2"/></svg></span>
         <h3>Разные голоса у героев</h3>
         <p>18 дикторов. Один голос на всех, два — мужской и женский, или свой у каждого персонажа. Выбор запоминается для игры.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h1.5M7.5 8v8M11.5 4.5v15M15.5 9v6M19.5 11v2"/></svg></span>
         <h3>Живая интонация</h3>
         <p>Диктор говорит спокойно, взволнованно, громче или тише — как звучит реплика в оригинале. Задержку это не добавляет.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l4 3.5v-11L7 10H4z"/><path d="M17.5 8v7M15 12.5l2.5 2.5 2.5-2.5"/></svg></span>
         <h3>Оригинал не мешает</h3>
         <p>Пока говорит диктор, звук игры убавляется до выбранного уровня, а потом возвращается.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></span>
         <h3>Перевод — в наушники, игра — в колонки</h3>
         <p>Голос перевода и звук игры можно отправить на разные устройства. Подключили наушники во время игры — голос перейдёт на них.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.4" fill="currentColor" stroke="none"/></svg></span>
         <h3>Запись и стримы через OBS</h3>
         <p>LiveDub подключается к OBS: перевод попадает в запись, а звук игры под ним приглушается.</p>
       </article>
       <article class="card">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></span>
         <h3>Работает на вашем компьютере</h3>
         <p>Чтение субтитров, перевод и голос считаются у вас, без облака. Голос считает процессор — видеокарта остаётся игре.</p>
       </article>
@@ -294,6 +481,7 @@
 
 <section class="band" id="requirements">
   <div class="wrap">
+    <p class="eyebrow">Требования</p>
     <h2>Какой нужен компьютер</h2>
     <div class="req">
       <article class="req-card">
@@ -329,6 +517,7 @@
 <section class="band" id="buy">
   <div class="wrap buy">
     <div class="buy-text">
+      <p class="eyebrow">Покупка</p>
       <h2>Купить один раз — пользоваться всегда</h2>
       <p class="lead-small">Без подписки. Обновления бесплатные и ставятся сами. Одна покупка — один компьютер; лицензию можно переносить на новый.</p>
       <p class="price"><b>25 $</b><span>вместо 50 $ — скидка 50 %. Картой или по СБП около 2 050 ₽, в Telegram Stars — 1900. Точная сумма — на кнопке в боте.</span></p>
@@ -348,6 +537,7 @@
 <section class="band" id="faq">
   <div class="wrap faq">
     <div class="faq-head">
+      <p class="eyebrow">Вопросы</p>
       <h2>Ответы на вопросы</h2>
       <p class="lead-small">Всё, о чём спрашивают до и после покупки. Начните вводить слово — список сократится.</p>
       <label class="search">
@@ -617,6 +807,7 @@
     <nav aria-label="Ссылки">
       <a href="https://t.me/LiveDubAppBot" rel="noopener">Бот для покупки</a>
       <a href="https://t.me/live_dub" rel="noopener">Поддержка</a>
+      <a href="#learn">Обучение</a>
       <a href="https://youtu.be/vyllzf4pcO8" rel="noopener">Обзор на YouTube</a>
       <a href="https://youtu.be/LcRnWZOhnAc" rel="noopener">Видео про консоли</a>
     </nav>
