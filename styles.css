@@ -1,5 +1,6 @@
-/* LiveDub site. Colours and shapes follow the program's own window; headlines are set in Montserrat ExtraBold. */
-@font-face { font-family: "Montserrat"; src: url("assets/fonts/montserrat-800.woff") format("woff"); font-weight: 600 900; font-style: normal; font-display: swap; }
+/* LiveDub site. Colours and shapes follow the program's own window; the whole page is set in Rubik (the user's choice of six samples). */
+@font-face { font-family: "Rubik"; src: url("assets/fonts/rubik-400.woff") format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Rubik"; src: url("assets/fonts/rubik-700.woff") format("woff"); font-weight: 600 900; font-style: normal; font-display: swap; }
 :root {
   --bg: #0b0c10;
   --surface: rgba(255, 255, 255, 0.035);
@@ -19,8 +20,8 @@
   --radius: 18px;
   --radius-small: 12px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --display: "Montserrat", "Segoe UI Variable Display", "SF Pro Display", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-  --body: "Segoe UI Variable Text", "SF Pro Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --display: "Rubik", "Segoe UI Variable Display", "SF Pro Display", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --body: "Rubik", "Segoe UI Variable Text", "SF Pro Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -50,8 +51,8 @@ a:hover { color: #7df0c8; }
 .skip:focus { top: 12px; color: var(--accent-ink); }
 
 h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
-h1 { font-size: clamp(2.15rem, 5.3vw, 4.05rem); line-height: 1.04; font-weight: 800; letter-spacing: -0.035em; }
-h2 { font-size: clamp(1.65rem, 3.3vw, 2.5rem); line-height: 1.12; font-weight: 800; letter-spacing: -0.03em; }
+h1 { font-size: clamp(2.3rem, 5.8vw, 4.4rem); line-height: 1.04; font-weight: 700; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.75rem, 3.5vw, 2.65rem); line-height: 1.12; font-weight: 700; letter-spacing: -0.02em; }
 h3 { font: 650 1.2rem/1.25 var(--body); letter-spacing: -0.01em; }
 p { margin: 0; }
 .grad { white-space: nowrap; background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent; }
