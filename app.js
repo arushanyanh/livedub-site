@@ -49,10 +49,10 @@
   const duck = document.getElementById("demo-duck");
   const duckValue = document.getElementById("demo-duck-value");
   const LINES = [
-    { name: "Марк", text: "Ты это слышал?", voice: "Виктор", after: "0,72" },
-    { name: "Лина", text: "Тихо. Они уже на этаже.", voice: "Диана", after: "0,69" },
-    { name: "Марк", text: "Тогда уходим через крышу. Быстро!", voice: "Виктор", after: "0,84" },
-    { name: "Лина", text: "Подожди… Дверь не заперта.", voice: "Диана", after: "0,75" },
+    { name: "Марк", text: "Ты это слышал?", voice: "Виктор", after: "0,3" },
+    { name: "Лина", text: "Тихо. Они уже на этаже.", voice: "Диана", after: "0,3" },
+    { name: "Марк", text: "Тогда уходим через крышу. Быстро!", voice: "Виктор", after: "0,3" },
+    { name: "Лина", text: "Подожди… Дверь не заперта.", voice: "Диана", after: "0,3" },
   ];
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -75,7 +75,7 @@
       name.textContent = `${line.name}:`;
       sub.append(name, ` ${line.text}`);
       sub.classList.remove("out");
-      await wait(720);
+      await wait(300);
       who.textContent = line.name;
       meta.textContent = `голос через ${line.after} с · диктор ${line.voice}`;
       bars.classList.add("on");
