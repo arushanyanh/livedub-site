@@ -1,4 +1,4 @@
-// LiveDub site: the examples' player, the live demo at the top, the tutorial and the search over the questions. No outside requests.
+// LiveDub site: the examples' player, the live demo at the top, the tutorial and the search over the questions.
 (() => {
   "use strict";
 
@@ -231,4 +231,26 @@
   };
   window.addEventListener("hashchange", openAsked);
   openAsked();
+
+  // --- The note about cookies: shown until "Понятно" is pressed once (remembered in this browser).
+  const cookie = document.getElementById("cookie");
+  if (cookie) {
+    let seen = false;
+    try { seen = localStorage.getItem("livedub-cookie") === "1"; } catch (error) { /* no storage: the note shows each time */ }
+    cookie.hidden = seen;
+    document.getElementById("cookie-ok").addEventListener("click", () => {
+      cookie.hidden = true;
+      try { localStorage.setItem("livedub-cookie", "1"); } catch (error) { /* nothing to remember it in */ }
+    });
+  }
+
+  // --- The visit counters (when the page has them): a press on a link to the bot is the goal "buy".
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest && event.target.closest('a[href*="t.me/LiveDubAppBot"]');
+    if (!link) return;
+    try {
+      if (window.ym && window.LIVEDUB_YM) window.ym(window.LIVEDUB_YM, "reachGoal", "buy");
+      if (window.gtag) window.gtag("event", "buy_click");
+    } catch (error) { /* a counter that is blocked must not break the link */ }
+  });
 })();
