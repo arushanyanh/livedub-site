@@ -13,7 +13,9 @@
       "gta5-dub": "GTA V с готовой русской озвучкой: катсцены идут целыми дорожками, реплики в игре — по субтитрам. От субтитра до звука — около 0,3 с.",
       "gta5-voice": "GTA V в режиме «Одним голосом»: все реплики читает один диктор, как в закадровом переводе. Диктор начинает говорить в среднем через 0,7 секунды после субтитра.",
     };
-    const chosen = { game: "gta6", voice: "dub" };
+    // (A page under a search query lies one folder down and shows one game: it says so on the box.)
+    const base = box.dataset.base || "";
+    const chosen = { game: box.dataset.game || "gta6", voice: box.dataset.voice || "dub" };
     box.addEventListener("click", (event) => {
       const button = event.target.closest("button[data-game], button[data-voice]");
       if (!button) return;
@@ -28,8 +30,8 @@
       // (The same moment of the same game stays on screen when only the voice is changed.)
       const at = kind === "voice" ? video.currentTime : 0;
       const playing = !video.paused;
-      video.poster = `assets/demo/${chosen.game}.jpg`;
-      video.src = `assets/demo/${name}.mp4`;
+      video.poster = `${base}assets/demo/${chosen.game}.jpg`;
+      video.src = `${base}assets/demo/${name}.mp4`;
       note.textContent = NOTES[name];
       if (at > 0 || playing) {
         video.addEventListener("loadedmetadata", () => {

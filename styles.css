@@ -178,7 +178,7 @@ p { margin: 0; }
 .dub-card { padding: 26px 28px; border-radius: var(--radius); border: 1px solid var(--line-strong); background: linear-gradient(135deg, rgba(139, 123, 255, 0.13), rgba(47, 224, 162, 0.08)); }
 .dub-card h3 { color: var(--muted); font-size: 1rem; font-weight: 600; letter-spacing: 0.02em; }
 .dub-card .big { font: 800 clamp(2rem, 4vw, 2.9rem)/1.05 var(--display); letter-spacing: -0.03em; margin-top: 6px; font-variant-numeric: tabular-nums; }
-.dub-card p:last-child { color: var(--muted); margin-top: 4px; }
+.dub-card p:not(.big) { color: var(--muted); margin-top: 4px; }
 .dub-soon { border-style: dashed; background: none; }
 .dub-soon .big { background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; }
 
@@ -364,6 +364,40 @@ details p { color: var(--muted); padding: 0 34px 16px 2px; max-width: 44em; }
   .log-head b { font-size: 1.3rem; }
   .lesson-play { left: 10px; bottom: 10px; font-size: 0.88rem; }
   .num { font-size: 2.2rem; }
+}
+
+/* The pages under one search query each (site-src/pages.json): a plainer first screen, four steps in a row, links between the pages */
+.crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; color: var(--faint); font-size: 0.9rem; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--text); }
+.crumbs span::before { content: "/"; margin-right: 8px; }
+.page-hero h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.08; max-width: 17em; }
+.page-hero .lead { max-width: 44em; }
+.page-hero .facts { max-width: 860px; }
+.nav a[aria-current] { color: var(--text); background: var(--raised); }
+.steps-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.steps-4 li { padding: 24px 22px 26px; }
+.steps a, .card p a, .ticks a { text-decoration-thickness: 1px; }
+.page-clip { max-width: 920px; margin-top: 26px; }
+.page-ticks { max-width: 50em; gap: 12px; font-size: 1.02rem; }
+.page-faq { max-width: 880px; margin-top: 24px; border-bottom: 1px solid var(--line); }
+.page-faq + .note { margin-top: 18px; }
+.more { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; font-size: 0.95rem; font-weight: 600; text-decoration: none; }
+.more::after { content: ""; width: 7px; height: 7px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); transition: transform 0.18s var(--ease); }
+.more:hover::after { transform: translateX(3px) rotate(45deg); }
+.card-link h3 a { color: var(--text); text-decoration: none; }
+.card-link h3 a::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card-link:hover h3 a { color: var(--accent); }
+#more .note { margin-top: 22px; }
+.foot-pages { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-bottom: 18px; padding-top: 20px; border-top: 1px solid var(--line); }
+.foot-pages span { color: var(--faint); }
+.foot-pages a[aria-current] { color: var(--text); }
+@media (max-width: 1020px) {
+  .steps-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .steps-4 { grid-template-columns: minmax(0, 1fr); }
+  .page-clip { border-radius: 14px; }
 }
 
 /* The note about cookies: shown once, while the page has visit counters. */
